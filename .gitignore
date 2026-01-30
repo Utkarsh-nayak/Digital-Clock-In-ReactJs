@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Allow gitignore itself
+!.gitignore
+
+# Allow src folder
+!src/
+
+# Allow all files inside src
+!src/**
