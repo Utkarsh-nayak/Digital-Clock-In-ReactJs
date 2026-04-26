@@ -1,11 +1,13 @@
-# Ignore everything
-*
+# dependencies
+node_modules/
 
-# Allow gitignore itself
-!.gitignore
+# environment variables
+.env
 
-# Allow src folder
-!src/
+# build files
+dist/
+build/
 
-# Allow all files inside src
-!src/**
+# logs
+npm-debug.log*
+yarn-debug.log*
